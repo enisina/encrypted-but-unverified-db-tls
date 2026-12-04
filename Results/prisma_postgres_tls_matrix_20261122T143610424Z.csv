@@ -1,0 +1,4 @@
+"timestamp","database","orm","adapter","mode","success","tls","protocol","cipher","error"
+"2026-11-22T14:36:10.125Z","PostgreSQL","Prisma 7.10.1","PrismaPg / node-postgres","default","true","false","","",""
+"2026-11-22T14:36:10.288Z","PostgreSQL","Prisma 7.10.1","PrismaPg / node-postgres","encrypted_only","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:36:10.421Z","PostgreSQL","Prisma 7.10.1","PrismaPg / node-postgres","verified_tls","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""

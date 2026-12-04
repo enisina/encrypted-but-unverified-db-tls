@@ -1,0 +1,25 @@
+﻿services:
+  mysql-untrusted-test:
+    image: mysql:8.0
+    container_name: t4b-mysql-untrusted-test
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: testdb
+      MYSQL_USER: tester
+      MYSQL_PASSWORD: testpass
+    ports:
+      - "33310:3306"
+    volumes:
+      - mysql_untrusted_test_data:/var/lib/mysql
+      - mysql_untrusted_test_certs:/certs:ro
+    command:
+      - --ssl-ca=/certs/server.pem
+      - --ssl-cert=/certs/server.pem
+      - --ssl-key=/certs/server.key
+
+volumes:
+  mysql_untrusted_test_data:
+    name: t4b-measurement_mysql_untrusted_test_data
+  mysql_untrusted_test_certs:
+    external: true
+    name: t4b-measurement_untrusted_test_certs

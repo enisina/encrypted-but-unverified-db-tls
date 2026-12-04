@@ -3,7 +3,26 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+node_modules/
+.tools/
+generated/
 Results/*.csv
 *.key
 *.p12
 *.pfx
+
+# Include reviewed Java truststores (trusted certificates only)
+!Bonus_Driver_Matrix/Java/t4b-ca-truststore.p12
+!Bonus_Driver_Matrix/Java/t4b-verification-test-ca.p12
+
+# Private-key PEM files
+*-key.pem
+*private*.pem
+
+# Build output
+**/target/
+
+# Backup and temporary files
+*.bak
+*.backup
+*.before_*

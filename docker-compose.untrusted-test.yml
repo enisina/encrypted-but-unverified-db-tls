@@ -1,0 +1,27 @@
+﻿services:
+  postgres-untrusted-test:
+    image: postgres:15-bookworm
+    container_name: t4b-postgres-untrusted-test
+    environment:
+      POSTGRES_USER: tester
+      POSTGRES_PASSWORD: testpass
+      POSTGRES_DB: testdb
+    ports:
+      - "55433:5432"
+    volumes:
+      - untrusted_test_data:/var/lib/postgresql/data
+      - untrusted_test_certs:/certs:ro
+    command:
+      - postgres
+      - -c
+      - ssl=on
+      - -c
+      - ssl_cert_file=/certs/server.pem
+      - -c
+      - ssl_key_file=/certs/server.key
+
+volumes:
+  untrusted_test_data:
+  untrusted_test_certs:
+    external: true
+    name: t4b-measurement_untrusted_test_certs

@@ -1,5 +1,4 @@
 import csv
-import os
 import socket
 from contextlib import contextmanager
 from pathlib import Path
@@ -9,10 +8,6 @@ import psycopg2
 import pg8000.dbapi
 import pymysql
 
-
-DB_USER = os.environ["DB_USER"]
-DB_PASSWORD = os.environ["DB_PASSWORD"]
-DB_NAME = os.environ["DB_NAME"]
 
 OUTPUT = Path("Results/additional_drivers_default_matrix.csv")
 
@@ -104,9 +99,9 @@ def run_test(driver, scenario, config):
             kwargs = {
                 "host": hostname,
                 "port": port,
-                "dbname": DB_NAME,
-                "user": DB_USER,
-                "password": DB_PASSWORD,
+                "dbname": "testdb",
+                "user": "tester",
+                "password": "testpass",
                 "connect_timeout": 5,
             }
             if scenario == "M3":
@@ -119,9 +114,9 @@ def run_test(driver, scenario, config):
             kwargs = {
                 "host": hostname,
                 "port": port,
-                "database": DB_NAME,
-                "user": DB_USER,
-                "password": DB_PASSWORD,
+                "database": "testdb",
+                "user": "tester",
+                "password": "testpass",
                 "timeout": 5,
             }
             if scenario == "M3":
@@ -135,9 +130,9 @@ def run_test(driver, scenario, config):
             kwargs = {
                 "host": hostname,
                 "port": port,
-                "database": DB_NAME,
-                "user": DB_USER,
-                "password": DB_PASSWORD,
+                "database": "testdb",
+                "user": "tester",
+                "password": "testpass",
                 "connect_timeout": 5,
             }
             if scenario == "M3":

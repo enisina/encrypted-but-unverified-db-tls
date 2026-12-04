@@ -1,5 +1,4 @@
 import csv
-import os
 import random
 import statistics
 import time
@@ -9,9 +8,6 @@ from pathlib import Path
 import mysql.connector
 import psycopg
 
-DB_USER = os.environ["DB_USER"]
-DB_PASSWORD = os.environ["DB_PASSWORD"]
-DB_NAME = os.environ["DB_NAME"]
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 RESULTS_DIR = PROJECT_DIR / "Results"
 CA_FILE = PROJECT_DIR / "Certificates" / "ca.pem"
@@ -61,9 +57,9 @@ def connection_settings(driver, mode):
         settings = {
             "host": "localhost",
             "port": 5432,
-            "dbname": DB_NAME,
-            "user": DB_USER,
-            "password": DB_PASSWORD,
+            "dbname": "testdb",
+            "user": "tester",
+            "password": "testpass",
             "connect_timeout": 5,
         }
 
@@ -85,9 +81,9 @@ def connection_settings(driver, mode):
     settings = {
         "host": "localhost",
         "port": 3307,
-        "database": DB_NAME,
-        "user": DB_USER,
-        "password": DB_PASSWORD,
+        "database": "testdb",
+        "user": "tester",
+        "password": "testpass",
         "connection_timeout": 5,
     }
 

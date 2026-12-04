@@ -1,0 +1,10 @@
+driver,version,scenario,hostname,port,observed_result,exception,tls_version,cipher
+psycopg2,2.9.13,M1,localhost,55433,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M1,localhost,55433,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M1,localhost,3307,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M2,localhost,55432,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M2,localhost,55432,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M2,localhost,33307,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M3,wrong.example,55432,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M3,wrong.example,55432,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M3,wrong.example,33307,Accepted,,TLSv1.3,TLS_AES_256_GCM_SHA384

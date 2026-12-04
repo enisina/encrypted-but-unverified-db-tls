@@ -1,0 +1,10 @@
+driver,version,scenario,certificate,hostname,expected_result,observed_result,exception,tls_version,cipher
+pg8000,1.31.6,M1,Self-signed,localhost,Reject,Rejected,SSLCertVerificationError,,
+pg8000,1.31.6,M2,Trusted test CA,localhost,Accept,Accepted,None,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M3,Trusted test CA,wrong.example,Reject,Rejected,SSLCertVerificationError,,
+psycopg2,2.9.13,M1,Self-signed,localhost,Reject,Rejected,OperationalError,,
+psycopg2,2.9.13,M2,Trusted test CA,localhost,Accept,Accepted,None,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M3,Trusted test CA,wrong.example,Reject,Rejected,OperationalError,,
+PyMySQL,1.2.4,M1,Original MySQL; untrusted test CA,localhost,Reject,Rejected,OperationalError,,
+PyMySQL,1.2.4,M2,Trusted verification-test CA,localhost,Accept,Accepted,None,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M3,Trusted CA; wrong hostname,wrong.example,Reject,Rejected,OperationalError,,

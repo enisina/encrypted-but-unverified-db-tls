@@ -1,0 +1,211 @@
+# RQ3: Performance Impact of TLS in Database Client Drivers
+
+## 1. Research question and hypothesis
+
+**RQ3:** How does verified TLS affect connection establishment and steady-state query latency compared with plaintext and encrypted-only connections?
+
+**H3:** Verified TLS increases median fresh-connection latency compared with plaintext connections. The effect on queries executed over established connections is examined separately.
+
+This experiment evaluates two database clients:
+
+- Psycopg 3.3.9 connecting to PostgreSQL 15.
+- MySQL Connector/Python 26.10.0 connecting to MySQL 8.0.
+
+All measurements were collected in a local Docker-based environment on the same synthetic database dataset.
+
+## 2. Experimental design
+
+Both databases contained identical synthetic data:
+
+- 10,000 customers.
+- 50,000 orders.
+- A primary key on each table's identifier.
+- A unique index on customer email.
+- An index on `orders.customer_id`.
+
+The experiment compared three connection modes:
+
+1. **Plaintext:** TLS disabled.
+2. **Encrypted-only:** TLS encryption enabled without certificate and hostname verification.
+3. **Verified TLS:** TLS encryption enabled with CA certificate validation and hostname verification.
+
+Three query types were measured:
+
+- **Simple query:** `SELECT 1`.
+- **Indexed lookup:** retrieve a customer using `customer_id = 5000`.
+- **Join lookup:** retrieve a customer and associated orders using the customer identifier.
+
+The same query logic and dataset were used across connection modes for each database.
+
+### 2.1 Measurement procedure
+
+The experiment used five independent runs per driver and connection mode.
+
+For the query benchmark, each run and condition included:
+
+- 100 warm-up executions per query type.
+- 1,000 measured executions per query type.
+
+For the fresh-connection benchmark, each run and condition included:
+
+- 100 warm-up connection attempts.
+- 1,000 measured connection attempts.
+
+The order of experimental conditions was randomized within runs.
+
+This produced:
+
+| Measurement | Calculation | Measured observations |
+|---|---:|---:|
+| Query benchmark | 2 drivers × 3 modes × 3 query types × 5 runs × 1,000 | 90,000 |
+| Fresh connections | 2 drivers × 3 modes × 5 runs × 1,000 | 30,000 |
+| **Total** | | **120,000** |
+
+Warm-up executions were additional and are not included in these measured observation counts.
+
+### 2.2 Timing definitions
+
+Fresh-connection latency measures the client-observed time required for the database connection operation to return successfully. Connection settings were prepared before timing, and TLS metadata inspection and connection closing were performed outside the measured interval.
+
+Query latency measures the client-observed round-trip time for query execution and result fetching over an already-established connection. Connection establishment is therefore excluded from the query benchmark.
+
+These two measurements are reported separately because they represent different performance costs.
+
+## 3. Fresh-connection results
+
+The median fresh-connection latencies were calculated as the median of the five run-level medians:
+
+| Driver | Plaintext | Encrypted-only | Verified TLS |
+|---|---:|---:|---:|
+| PostgreSQL / Psycopg | 25.47 ms | 76.54 ms | 79.50 ms |
+| MySQL / Connector/Python | 14.98 ms | 26.70 ms | 26.45 ms |
+
+The median overhead relative to plaintext, calculated from paired run-level medians, was:
+
+| Driver | Encrypted-only overhead | Verified TLS overhead |
+|---|---:|---:|
+| PostgreSQL / Psycopg | +200.28% | +212.08% |
+| MySQL / Connector/Python | +78.13% | +76.64% |
+
+Verified TLS therefore showed substantially higher fresh-connection latency than plaintext for both tested clients.
+
+The run-level results were consistent:
+
+- PostgreSQL plaintext medians ranged from approximately 25.37 to 25.64 ms.
+- PostgreSQL encrypted-only medians ranged from approximately 76.39 to 76.88 ms.
+- PostgreSQL verified TLS medians ranged from approximately 79.41 to 79.59 ms.
+- MySQL plaintext medians ranged from approximately 14.85 to 15.15 ms.
+- MySQL encrypted-only medians ranged from approximately 26.45 to 26.83 ms.
+- MySQL verified TLS medians ranged from approximately 26.25 to 26.60 ms.
+
+This consistency across the five runs indicates that the observed connection-latency differences were not driven by one unusually slow run.
+
+### 3.1 Interpretation
+
+Both clients incurred a substantial connection-establishment cost when TLS was enabled.
+
+The measured difference between encrypted-only and verified TLS was comparatively small. This suggests that, in this environment and for these clients, most of the observed additional connection latency was associated with establishing the encrypted connection rather than certificate and hostname verification alone.
+
+This interpretation is specific to the tested software versions, configuration, and local environment. It should not be generalized to all database drivers or deployments.
+
+## 4. Established-connection query results
+
+The median overhead percentages relative to plaintext, calculated from paired run-level medians, were:
+
+| Driver | Query type | Encrypted-only | Verified TLS |
+|---|---|---:|---:|
+| MySQL | Indexed lookup | +11.51% | +7.42% |
+| MySQL | Join lookup | +10.32% | +4.03% |
+| MySQL | Simple query | +11.26% | +9.07% |
+| PostgreSQL | Indexed lookup | +15.15% | +12.74% |
+| PostgreSQL | Join lookup | +39.22% | +13.58% |
+| PostgreSQL | Simple query | +16.03% | +33.21% |
+
+The query results show smaller overhead estimates than the fresh-connection results in most cases. However, the effect varied by driver and query type.
+
+The estimated PostgreSQL join overhead under encrypted-only TLS was comparatively high, while the verified TLS estimate was lower. The simple-query estimate for PostgreSQL also varied considerably across runs.
+
+These results do not establish a consistent additional query-latency penalty caused specifically by certificate verification. Six of the twelve query comparisons have 95% bootstrap confidence intervals that include zero, while the other six have intervals entirely above zero. The intervals are particularly wide for several PostgreSQL comparisons, indicating substantial uncertainty in those run-level estimates.
+
+The query measurements concern established connections only. They do not include the cost of opening a new connection for each query.
+
+## 5. Bootstrap confidence intervals
+
+For each comparison, the analysis calculated paired run-level differences between the TLS condition and plaintext.
+
+The overhead percentage was calculated as:
+
+`100 × (TLS run median − plaintext run median) / plaintext run median`
+
+Percentile bootstrap confidence intervals were estimated by resampling the five paired run-level effects with replacement over 20,000 iterations.
+
+The resulting intervals are recorded in:
+
+`Results/tls_overhead_summary.csv`
+
+For fresh connections, the reported 95% bootstrap intervals were:
+
+| Driver | TLS mode | Median overhead | 95% bootstrap interval |
+|---|---|---:|---:|
+| PostgreSQL | Encrypted-only | +200.28% | +198.53% to +201.78% |
+| PostgreSQL | Verified TLS | +212.08% | +209.73% to +213.22% |
+| MySQL | Encrypted-only | +78.13% | +75.42% to +80.58% |
+| MySQL | Verified TLS | +76.64% | +74.92% to +78.97% |
+
+These intervals are descriptive, exploratory estimates based on only five independent runs. They should not be treated as definitive inferential evidence. The 1,000 observations within each run are not independent experimental runs and were not treated as such for this bootstrap procedure.
+
+## 6. Assessment of H3
+
+**H3 is supported by the observed direction of the fresh-connection results for both tested clients.**
+
+Verified TLS increased median fresh-connection latency relative to plaintext:
+
+- Approximately 212.08% for Psycopg/PostgreSQL.
+- Approximately 76.64% for MySQL Connector/Python.
+
+The results for established-connection queries are more mixed. The estimated overheads are generally smaller, but vary by query type and driver. The experiment does not provide consistent evidence that certificate verification adds a substantial query-execution penalty once a connection is established.
+
+The findings therefore support H3 for fresh-connection establishment in this experimental environment. They do not justify a general claim that verified TLS imposes the same overhead on every database query.
+
+## 7. Limitations
+
+The following limitations should be considered when interpreting these findings:
+
+1. **Limited number of independent runs:** Five independent runs provide a limited basis for estimating between-run variability. Bootstrap confidence intervals are exploratory.
+2. **Local environment:** Both databases ran in Docker on the same host. Network latency and infrastructure characteristics differ from production deployments.
+3. **Limited client sample:** Only Psycopg 3.3.9 and MySQL Connector/Python 26.10.0 were evaluated in this performance experiment.
+4. **Version specificity:** Results may differ with other driver, database, TLS library, operating system, and Python versions.
+5. **Synthetic workload:** The benchmark uses a fixed synthetic dataset and three query types. It does not represent every real-world database workload.
+6. **Connection behavior:** The connection benchmark measures fresh connection establishment. It does not measure connection-pool behavior or the performance of reused pooled connections.
+7. **Hardware and runtime effects:** CPU scheduling, Docker overhead, system load, and local resource contention may influence latency.
+8. **No external-network validation:** These measurements do not establish performance behavior over remote networks or under production traffic.
+
+## 8. Reproducibility and supporting files
+
+The raw measurements and analysis outputs are preserved separately.
+
+Raw data:
+
+- `Results/benchmark_query_results.csv`
+- `Results/benchmark_connection_results.csv`
+
+Analysis outputs:
+
+- `Results/query_run_summaries.csv`
+- `Results/connection_run_summaries.csv`
+- `Results/tls_overhead_summary.csv`
+- `Results/analysis_report.txt`
+
+Analysis script:
+
+- `Tests/analyze_benchmarks.py`
+
+The raw benchmark files were not modified during analysis.
+
+## 9. Overall finding
+
+In this local measurement environment, TLS had a substantial effect on fresh database connection establishment for both tested clients. Verified TLS increased median fresh-connection latency by approximately 212% for PostgreSQL/Psycopg and 77% for MySQL/Connector/Python relative to plaintext.
+
+By comparison, query latency over established connections showed smaller and less consistent differences. The results suggest that the principal measured performance cost of TLS in this experiment occurs during connection establishment rather than during repeated query execution over an existing connection.
+
+These findings are limited to the tested drivers, versions, workload, and environment. Further experiments with additional drivers, more independent runs, connection pooling, and remote network conditions would be useful to assess generalizability.

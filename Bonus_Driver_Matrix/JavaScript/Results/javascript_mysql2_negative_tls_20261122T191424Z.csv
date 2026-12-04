@@ -1,0 +1,11 @@
+timestamp_utc,mode,attempt,host,port,outcome,error_code,error_message,tls_rejection_confirmed
+"2026-11-22T19:14:22.587Z","M1_untrusted_certificate","1","localhost","33310","tls_rejected","HANDSHAKE_SSL_ERROR","self-signed certificate; if the root CA is installed locally  try running Node.js with --use-system-ca","true"
+"2026-11-22T19:14:23.650Z","M1_untrusted_certificate","2","localhost","33310","tls_rejected","HANDSHAKE_SSL_ERROR","self-signed certificate; if the root CA is installed locally  try running Node.js with --use-system-ca","true"
+"2026-11-22T19:14:23.687Z","M1_untrusted_certificate","3","localhost","33310","tls_rejected","HANDSHAKE_SSL_ERROR","self-signed certificate; if the root CA is installed locally  try running Node.js with --use-system-ca","true"
+"2026-11-22T19:14:23.706Z","M1_untrusted_certificate","4","localhost","33310","tls_rejected","HANDSHAKE_SSL_ERROR","self-signed certificate; if the root CA is installed locally  try running Node.js with --use-system-ca","true"
+"2026-11-22T19:14:23.746Z","M1_untrusted_certificate","5","localhost","33310","tls_rejected","HANDSHAKE_SSL_ERROR","self-signed certificate; if the root CA is installed locally  try running Node.js with --use-system-ca","true"
+"2026-11-22T19:14:23.797Z","M3_wrong_hostname","1","127.0.0.2","33307","connected","","","false"
+"2026-11-22T19:14:23.944Z","M3_wrong_hostname","2","127.0.0.2","33307","connected","","","false"
+"2026-11-22T19:14:24.013Z","M3_wrong_hostname","3","127.0.0.2","33307","connected","","","false"
+"2026-11-22T19:14:24.041Z","M3_wrong_hostname","4","127.0.0.2","33307","connected","","","false"
+"2026-11-22T19:14:24.067Z","M3_wrong_hostname","5","127.0.0.2","33307","connected","","","false"

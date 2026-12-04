@@ -1,0 +1,51 @@
+"scenario","attempt","host","port","outcome","tls_rejection_confirmed","error_message","timestamp"
+"M1_untrusted_certificate","1","localhost","55433","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca`","2026-11-22T19:37:09.748Z"
+"M1_untrusted_certificate","2","localhost","55433","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca`","2026-11-22T19:37:10.487Z"
+"M1_untrusted_certificate","3","localhost","55433","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca`","2026-11-22T19:37:10.514Z"
+"M1_untrusted_certificate","4","localhost","55433","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca`","2026-11-22T19:37:10.540Z"
+"M1_untrusted_certificate","5","localhost","55433","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca`","2026-11-22T19:37:10.584Z"
+"M3_wrong_hostname","1","127.0.0.2","55432","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: Hostname/IP does not match certificate's altnames: IP: 127.0.0.2 is not in the cert's list: 127.0.0.1`","2026-11-22T19:37:10.609Z"
+"M3_wrong_hostname","2","127.0.0.2","55432","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: Hostname/IP does not match certificate's altnames: IP: 127.0.0.2 is not in the cert's list: 127.0.0.1`","2026-11-22T19:37:10.658Z"
+"M3_wrong_hostname","3","127.0.0.2","55432","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: Hostname/IP does not match certificate's altnames: IP: 127.0.0.2 is not in the cert's list: 127.0.0.1`","2026-11-22T19:37:10.693Z"
+"M3_wrong_hostname","4","127.0.0.2","55432","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: Hostname/IP does not match certificate's altnames: IP: 127.0.0.2 is not in the cert's list: 127.0.0.1`","2026-11-22T19:37:10.720Z"
+"M3_wrong_hostname","5","127.0.0.2","55432","tls_rejected","true","code=P2010: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `N/A`. Message: `Error opening a TLS connection: Hostname/IP does not match certificate's altnames: IP: 127.0.0.2 is not in the cert's list: 127.0.0.1`","2026-11-22T19:37:10.747Z"

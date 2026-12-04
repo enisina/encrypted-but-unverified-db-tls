@@ -1,13 +1,8 @@
 from pathlib import Path
-import os
 import ssl
 import psycopg2
 import pg8000.dbapi
 import pymysql
-
-DB_USER = os.environ["DB_USER"]
-DB_PASSWORD = os.environ["DB_PASSWORD"]
-DB_NAME = os.environ["DB_NAME"]
 
 CA_FILE = Path("Certificates/ca.pem").resolve()
 
@@ -20,9 +15,9 @@ def test_psycopg2():
         conn = psycopg2.connect(
             host="localhost",
             port=5432,
-            dbname=DB_NAME,
-            user=DB_USER,
-            password=DB_PASSWORD,
+            dbname="testdb",
+            user="tester",
+            password="testpass",
             connect_timeout=5,
             sslmode="verify-full",
             sslrootcert=str(CA_FILE)
@@ -58,9 +53,9 @@ def test_pg8000():
         conn = pg8000.dbapi.connect(
             host="localhost",
             port=5432,
-            database=DB_NAME,
-            user=DB_USER,
-            password=DB_PASSWORD,
+            database="testdb",
+            user="tester",
+            password="testpass",
             timeout=5,
             ssl_context=context
         )
@@ -90,9 +85,9 @@ def test_pymysql():
         conn = pymysql.connect(
             host="localhost",
             port=3307,
-            database=DB_NAME,
-            user=DB_USER,
-            password=DB_PASSWORD,
+            database="testdb",
+            user="tester",
+            password="testpass",
             connect_timeout=5,
             ssl_ca=str(CA_FILE),
             ssl_verify_cert=True,

@@ -1,0 +1,4 @@
+driver,version,scenario,certificate,hostname,expected_result,observed_result,exception,tls_version,cipher
+PyMySQL,1.2.4,M1,Original MySQL; untrusted test CA,localhost,Reject,Rejected,OperationalError,,
+PyMySQL,1.2.4,M2,Trusted verification-test CA,localhost,Accept,Accepted,None,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M3,Trusted CA; wrong hostname,wrong.example,Reject,Rejected,OperationalError,,

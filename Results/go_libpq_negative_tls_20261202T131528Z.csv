@@ -1,0 +1,11 @@
+timestamp_utc,driver,mode,attempt,outcome,tls_rejection_confirmed,error
+2026-12-02T13:15:28.2698775Z,lib/pq,M1,1,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T13:15:28.3436452Z,lib/pq,M1,2,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T13:15:28.4067171Z,lib/pq,M1,3,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T13:15:28.7745713Z,lib/pq,M1,4,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T13:15:28.8387739Z,lib/pq,M1,5,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T13:15:28.9002495Z,lib/pq,M3,1,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T13:15:28.9590136Z,lib/pq,M3,2,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T13:15:29.019233Z,lib/pq,M3,3,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T13:15:29.0794548Z,lib/pq,M3,4,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T13:15:29.1396268Z,lib/pq,M3,5,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"

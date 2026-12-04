@@ -1,0 +1,5 @@
+﻿driver,configuration,observations,successful_connections,tls_enabled_connections,plaintext_connections,failed_connections
+MySQL Connector/Python 26.10.0,default,5,5,0,5,0
+MySQL Connector/Python 26.10.0,verified,5,0,0,0,5
+Psycopg 3.3.9,default,5,5,0,5,0
+Psycopg 3.3.9,verified,5,0,0,0,5

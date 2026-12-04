@@ -1,0 +1,10 @@
+timestamp,driver,database,mode,success,tls,protocol,cipher,error
+2026-11-22T15:08:39.8950368Z,pgx,postgresql,default,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.1682655Z,pgx,postgresql,encrypted_only,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.3259744Z,pgx,postgresql,verified_tls,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.492057Z,lib/pq,postgresql,default,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.6490278Z,lib/pq,postgresql,encrypted_only,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.8060668Z,lib/pq,postgresql,verified_tls,true,true,TLSv1.3,TLS_AES_256_GCM_SHA384,
+2026-11-22T15:08:40.9583365Z,go-sql-driver/mysql,mysql,default,true,false,,,
+2026-11-22T15:08:40.9911392Z,go-sql-driver/mysql,mysql,encrypted_only,true,true,TLSv1.3,TLS_AES_128_GCM_SHA256,
+2026-11-22T15:08:41.0788359Z,go-sql-driver/mysql,mysql,verified_tls,true,true,TLSv1.3,TLS_AES_128_GCM_SHA256,

@@ -1,6 +1,5 @@
 
 import csv
-import os
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -19,9 +18,9 @@ RESULTS_FILE = PROJECT_FOLDER / "Results" / "tls_matrix_results.csv"
 
 TRIALS = 5
 
-DB_USER = os.environ["DB_USER"]
-DB_PASSWORD = os.environ["DB_PASSWORD"]
-DB_NAME = os.environ["DB_NAME"]
+DB_USER = "tester"
+DB_PASSWORD = "testpass"
+DB_NAME = "testdb"
 
 MODES = {
     "M0": "TLS unavailable",

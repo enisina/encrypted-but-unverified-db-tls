@@ -1,0 +1,26 @@
+timestamp_utc,driver,driver_version,mode,trial,connection_accepted,tls_enabled,tls_version,tls_cipher,tls_specific_failure,expected_rejection,exception_type,exception_message
+2026-11-22T22:03:26.101707+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),default,1,True,False,,,False,False,,
+2026-11-22T22:03:26.280138+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),default,2,True,False,,,False,False,,
+2026-11-22T22:03:26.315441+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),default,3,True,False,,,False,False,,
+2026-11-22T22:03:26.349785+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),default,4,True,False,,,False,False,,
+2026-11-22T22:03:26.387261+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),default,5,True,False,,,False,False,,
+2026-11-22T22:03:26.423358+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),verified,1,False,,,,True,True,OperationalError,"connection to server at ""localhost"" (::1), port 55434 failed: server does not support SSL, but SSL was required
+"
+2026-11-22T22:03:26.439777+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),verified,2,False,,,,True,True,OperationalError,"connection to server at ""localhost"" (::1), port 55434 failed: server does not support SSL, but SSL was required
+"
+2026-11-22T22:03:26.454515+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),verified,3,False,,,,True,True,OperationalError,"connection to server at ""localhost"" (::1), port 55434 failed: server does not support SSL, but SSL was required
+"
+2026-11-22T22:03:26.469721+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),verified,4,False,,,,True,True,OperationalError,"connection to server at ""localhost"" (::1), port 55434 failed: server does not support SSL, but SSL was required
+"
+2026-11-22T22:03:26.481743+00:00,psycopg2,2.9.13 (dt dec pq3 ext lo64),verified,5,False,,,,True,True,OperationalError,"connection to server at ""localhost"" (::1), port 55434 failed: server does not support SSL, but SSL was required
+"
+2026-11-22T22:03:26.498564+00:00,pg8000,1.31.6,default,1,True,False,,,False,False,,
+2026-11-22T22:03:26.592384+00:00,pg8000,1.31.6,default,2,True,False,,,False,False,,
+2026-11-22T22:03:26.661138+00:00,pg8000,1.31.6,default,3,True,False,,,False,False,,
+2026-11-22T22:03:26.734961+00:00,pg8000,1.31.6,default,4,True,False,,,False,False,,
+2026-11-22T22:03:26.800582+00:00,pg8000,1.31.6,default,5,True,False,,,False,False,,
+2026-11-22T22:03:26.874580+00:00,pg8000,1.31.6,verified,1,False,,,,False,False,InterfaceError,Server refuses SSL
+2026-11-22T22:03:26.924559+00:00,pg8000,1.31.6,verified,2,False,,,,False,False,InterfaceError,Server refuses SSL
+2026-11-22T22:03:26.939357+00:00,pg8000,1.31.6,verified,3,False,,,,False,False,InterfaceError,Server refuses SSL
+2026-11-22T22:03:26.954910+00:00,pg8000,1.31.6,verified,4,False,,,,False,False,InterfaceError,Server refuses SSL
+2026-11-22T22:03:26.970734+00:00,pg8000,1.31.6,verified,5,False,,,,False,False,InterfaceError,Server refuses SSL

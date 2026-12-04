@@ -1,0 +1,16 @@
+﻿driver,version,scenario,description,observations,accepted,rejected,tls_connections,tls_versions,ciphers
+MySQL Connector/Python 26.10.0,26.10.0,M1,"Untrusted self-signed certificate, correct hostname",5,5,0,5,TLSv1.3,TLS_AES_128_GCM_SHA256
+MySQL Connector/Python 26.10.0,26.10.0,M2,"Trusted test CA, correct hostname",5,5,0,5,TLSv1.3,TLS_AES_128_GCM_SHA256
+MySQL Connector/Python 26.10.0,26.10.0,M3,"Trusted test CA, incorrect hostname",5,5,0,5,TLSv1.3,TLS_AES_128_GCM_SHA256
+Psycopg 3.3.9,3.3.9,M1,"Untrusted self-signed certificate, correct hostname",5,5,0,5,TLSv1.3,TLS_AES_256_GCM_SHA384
+Psycopg 3.3.9,3.3.9,M2,"Trusted test CA, correct hostname",5,5,0,5,TLSv1.3,TLS_AES_256_GCM_SHA384
+Psycopg 3.3.9,3.3.9,M3,"Trusted test CA, incorrect hostname",5,5,0,5,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M1,"Untrusted self-signed certificate, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M2,"Trusted test CA, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+PyMySQL,1.2.4,M3,"Trusted test CA, incorrect hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M1,"Untrusted self-signed certificate, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M2,"Trusted test CA, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+pg8000,1.31.6,M3,"Trusted test CA, incorrect hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M1,"Untrusted self-signed certificate, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M2,"Trusted test CA, correct hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384
+psycopg2,2.9.13,M3,"Trusted test CA, incorrect hostname",1,1,0,1,TLSv1.3,TLS_AES_256_GCM_SHA384

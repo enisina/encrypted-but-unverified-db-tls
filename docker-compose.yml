@@ -1,0 +1,43 @@
+
+services:
+  postgres:
+    image: postgres:15-bookworm
+    container_name: t4b-postgres
+    environment:
+      POSTGRES_USER: tester
+      POSTGRES_PASSWORD: testpass
+      POSTGRES_DB: testdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./Certificates:/certs:ro
+    command:
+      - postgres
+      - -c
+      - ssl=on
+      - -c
+      - ssl_cert_file=/var/lib/postgresql/data/server.crt
+      - -c
+      - ssl_key_file=/var/lib/postgresql/data/server.key
+  mysql:
+    image: mysql:8.0
+    container_name: t4b-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: testdb
+      MYSQL_USER: tester
+      MYSQL_PASSWORD: testpass
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./Certificates:/certs:ro
+    command:
+      - --ssl-ca=/certs/ca.pem
+      - --ssl-cert=/var/lib/mysql/server.crt
+      - --ssl-key=/var/lib/mysql/server.key
+
+volumes:
+  postgres_data:
+  mysql_data:

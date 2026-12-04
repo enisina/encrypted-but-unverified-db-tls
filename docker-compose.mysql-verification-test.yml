@@ -1,0 +1,24 @@
+﻿services:
+  mysql-verification-test:
+    image: mysql:8.0
+    container_name: t4b-mysql-verification-test
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: testdb
+      MYSQL_USER: tester
+      MYSQL_PASSWORD: testpass
+    ports:
+      - "33307:3306"
+    volumes:
+      - mysql_verification_test_data:/var/lib/mysql
+      - mysql_verification_test_certs:/certs:ro
+    command:
+      - --ssl-ca=/certs/ca.pem
+      - --ssl-cert=/certs/server.pem
+      - --ssl-key=/certs/server.key
+
+volumes:
+  mysql_verification_test_data:
+    name: t4b-measurement_mysql_verification_test_data
+  mysql_verification_test_certs:
+    name: t4b-measurement_mysql_verification_test_certs

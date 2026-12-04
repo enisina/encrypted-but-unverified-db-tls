@@ -1,0 +1,11 @@
+timestamp_utc,driver,database,mode,attempt,outcome,tls_rejection_confirmed,error
+2026-11-22T20:24:16.2366618Z,go-sql-driver/mysql,mysql,M1,1,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:24:16.2911077Z,go-sql-driver/mysql,mysql,M1,2,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:24:16.3470134Z,go-sql-driver/mysql,mysql,M1,3,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:24:16.4063084Z,go-sql-driver/mysql,mysql,M1,4,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:24:16.4634745Z,go-sql-driver/mysql,mysql,M1,5,tls_rejected,true,tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:24:16.5245694Z,go-sql-driver/mysql,mysql,M3,1,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:24:16.5794011Z,go-sql-driver/mysql,mysql,M3,2,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:24:16.63552Z,go-sql-driver/mysql,mysql,M3,3,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:24:16.6914887Z,go-sql-driver/mysql,mysql,M3,4,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:24:16.7475733Z,go-sql-driver/mysql,mysql,M3,5,tls_rejected,true,"tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"

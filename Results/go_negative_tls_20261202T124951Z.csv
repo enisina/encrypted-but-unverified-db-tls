@@ -1,0 +1,21 @@
+timestamp_utc,driver,database,mode,attempt,outcome,tls_rejection_confirmed,error
+2026-12-02T12:49:51.7666538Z,pgx,postgresql,M1,1,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T12:49:51.8316936Z,pgx,postgresql,M1,2,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T12:49:51.9347375Z,pgx,postgresql,M1,3,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T12:49:51.999003Z,pgx,postgresql,M1,4,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T12:49:52.0671999Z,pgx,postgresql,M1,5,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-12-02T12:49:52.1345248Z,pgx,postgresql,M3,1,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T12:49:52.2265718Z,pgx,postgresql,M3,2,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T12:49:52.3110925Z,pgx,postgresql,M3,3,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T12:49:52.3749869Z,pgx,postgresql,M3,4,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T12:49:52.4430678Z,pgx,postgresql,M3,5,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-12-02T12:50:02.4611636Z,lib/pq,postgresql,M1,1,connection_error,false,invalid connection
+2026-12-02T12:50:12.4992872Z,lib/pq,postgresql,M1,2,connection_error,false,invalid connection
+2026-12-02T12:50:22.5436959Z,lib/pq,postgresql,M1,3,connection_error,false,invalid connection
+2026-12-02T12:50:32.5823203Z,lib/pq,postgresql,M1,4,connection_error,false,invalid connection
+2026-12-02T12:50:42.6278041Z,lib/pq,postgresql,M1,5,connection_error,false,invalid connection
+2026-12-02T12:50:52.6525296Z,lib/pq,postgresql,M3,1,connection_error,false,invalid connection
+2026-12-02T12:51:02.6943298Z,lib/pq,postgresql,M3,2,connection_error,false,invalid connection
+2026-12-02T12:51:12.737082Z,lib/pq,postgresql,M3,3,connection_error,false,invalid connection
+2026-12-02T12:51:22.7633258Z,lib/pq,postgresql,M3,4,connection_error,false,invalid connection
+2026-12-02T12:51:32.8056241Z,lib/pq,postgresql,M3,5,connection_error,false,invalid connection

@@ -1,0 +1,11 @@
+timestamp,mode,trial,connection_accepted,expected_rejection,error
+"2026-11-22T18:43:37.421354700","M1_untrusted_certificate",1,false,true,"PSQLException: SSL error: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target"
+"2026-11-22T18:43:37.479861500","M1_untrusted_certificate",2,false,true,"PSQLException: SSL error: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target"
+"2026-11-22T18:43:37.519493700","M1_untrusted_certificate",3,false,true,"PSQLException: SSL error: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target"
+"2026-11-22T18:43:37.557477600","M1_untrusted_certificate",4,false,true,"PSQLException: SSL error: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target"
+"2026-11-22T18:43:37.595231600","M1_untrusted_certificate",5,false,true,"PSQLException: SSL error: (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target"
+"2026-11-22T18:43:37.809621900","M3_wrong_hostname",1,false,true,"PSQLException: The hostname 127.0.0.2 could not be verified by hostnameverifier PgjdbcHostnameVerifier."
+"2026-11-22T18:43:37.856036100","M3_wrong_hostname",2,false,true,"PSQLException: The hostname 127.0.0.2 could not be verified by hostnameverifier PgjdbcHostnameVerifier."
+"2026-11-22T18:43:37.903598200","M3_wrong_hostname",3,false,true,"PSQLException: The hostname 127.0.0.2 could not be verified by hostnameverifier PgjdbcHostnameVerifier."
+"2026-11-22T18:43:37.957940500","M3_wrong_hostname",4,false,true,"PSQLException: The hostname 127.0.0.2 could not be verified by hostnameverifier PgjdbcHostnameVerifier."
+"2026-11-22T18:43:38.004334900","M3_wrong_hostname",5,false,true,"PSQLException: The hostname 127.0.0.2 could not be verified by hostnameverifier PgjdbcHostnameVerifier."

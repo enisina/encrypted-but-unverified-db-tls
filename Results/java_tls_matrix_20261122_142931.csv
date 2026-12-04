@@ -1,0 +1,7 @@
+timestamp,database,mode,success,tls,protocol,cipher,error
+"2026-11-22T14:29:32.867055700","PostgreSQL","default","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:29:33.331154700","MySQL","default","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:29:33.439198500","PostgreSQL","encrypted_only","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:29:33.541471900","MySQL","encrypted_only","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:29:33.677224400","PostgreSQL","verified_tls","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""
+"2026-11-22T14:29:33.839441200","MySQL","verified_tls","true","true","TLSv1.3","TLS_AES_256_GCM_SHA384",""

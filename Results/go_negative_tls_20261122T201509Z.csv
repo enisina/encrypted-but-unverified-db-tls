@@ -1,0 +1,31 @@
+timestamp_utc,driver,database,mode,attempt,outcome,tls_rejection_confirmed,error
+2026-11-22T20:15:09.8359806Z,pgx,postgresql,M1,1,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:15:09.8971826Z,pgx,postgresql,M1,2,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:15:09.9573843Z,pgx,postgresql,M1,3,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:15:10.0210126Z,pgx,postgresql,M1,4,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:15:10.0852675Z,pgx,postgresql,M1,5,tls_rejected,true,failed to connect to `user=tester database=testdb`: 127.0.0.1:55433 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate signed by unknown authority
+2026-11-22T20:15:10.1448538Z,pgx,postgresql,M3,1,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:15:10.2049951Z,pgx,postgresql,M3,2,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:15:10.2611191Z,pgx,postgresql,M3,3,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:15:10.325879Z,pgx,postgresql,M3,4,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:15:10.3853149Z,pgx,postgresql,M3,5,tls_rejected,true,"failed to connect to `user=tester database=testdb`: 127.0.0.1:55432 (127.0.0.1): failed to write startup message: write failed: tls: failed to verify certificate: x509: certificate is valid for localhost, not mismatch.invalid"
+2026-11-22T20:15:10.3935112Z,lib/pq,postgresql,M1,1,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4000719Z,lib/pq,postgresql,M1,2,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4061201Z,lib/pq,postgresql,M1,3,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4134454Z,lib/pq,postgresql,M1,4,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4191549Z,lib/pq,postgresql,M1,5,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4270018Z,lib/pq,postgresql,M3,1,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4321506Z,lib/pq,postgresql,M3,2,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4407369Z,lib/pq,postgresql,M3,3,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4500705Z,lib/pq,postgresql,M3,4,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4551984Z,lib/pq,postgresql,M3,5,tls_rejected,true,open C:Usersf-societyDesktopT4B-MeasurementCertificatesVerificationTestca.pem: The system cannot find the file specified.
+2026-11-22T20:15:10.4670126Z,go-sql-driver/mysql,mysql,M1,1,connected,false,
+2026-11-22T20:15:10.4784292Z,go-sql-driver/mysql,mysql,M1,2,connected,false,
+2026-11-22T20:15:10.4894061Z,go-sql-driver/mysql,mysql,M1,3,connected,false,
+2026-11-22T20:15:10.4984549Z,go-sql-driver/mysql,mysql,M1,4,connected,false,
+2026-11-22T20:15:10.5097862Z,go-sql-driver/mysql,mysql,M1,5,connected,false,
+2026-11-22T20:15:10.5209842Z,go-sql-driver/mysql,mysql,M3,1,connected,false,
+2026-11-22T20:15:10.5315608Z,go-sql-driver/mysql,mysql,M3,2,connected,false,
+2026-11-22T20:15:10.5432426Z,go-sql-driver/mysql,mysql,M3,3,connected,false,
+2026-11-22T20:15:10.5522708Z,go-sql-driver/mysql,mysql,M3,4,connected,false,
+2026-11-22T20:15:10.5634517Z,go-sql-driver/mysql,mysql,M3,5,connected,false,

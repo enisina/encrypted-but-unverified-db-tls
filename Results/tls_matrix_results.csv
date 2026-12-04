@@ -1,0 +1,131 @@
+timestamp,mode,mode_description,driver,configuration,trial,connection_success,tls_enabled,tls_version,cipher,error_type,error_message,hostname_test_method
+2026-11-15T09:52:15+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:15+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:16+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:52:17+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:53+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,default,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:58:54+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,default,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:54+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,default,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,default,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,default,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,default,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,default,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,default,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,default,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,default,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,verified,1,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: SSL error: certificate verify failed
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed",Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,verified,1,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,verified,2,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: SSL error: certificate verify failed
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed",Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,verified,2,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,verified,3,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: SSL error: certificate verify failed
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed",Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,verified,3,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,verified,4,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: SSL error: certificate verify failed
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed",Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,verified,4,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,Psycopg 3.3.9,verified,5,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: SSL error: certificate verify failed
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: SSL error: certificate verify failed",Correct hostname: localhost
+2026-11-15T09:58:55+01:00,M1,Untrusted self-signed certificate,MySQL Connector/Python 26.10.0,verified,5,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,Correct hostname: localhost
+2026-11-15T10:04:31+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,default,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:31+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,default,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,default,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,default,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,default,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,default,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,default,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,default,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,default,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,default,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,verified,1,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server certificate for ""localhost"" (and 1 other name) does not match host name ""wrong.example""",PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,verified,1,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,verified,2,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server certificate for ""localhost"" (and 1 other name) does not match host name ""wrong.example""",PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,verified,2,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,verified,3,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server certificate for ""localhost"" (and 1 other name) does not match host name ""wrong.example""",PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,verified,3,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,verified,4,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server certificate for ""localhost"" (and 1 other name) does not match host name ""wrong.example""",PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:32+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,verified,4,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:33+01:00,M3,"Trusted certificate, incorrect hostname",Psycopg 3.3.9,verified,5,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server certificate for ""localhost"" (and 1 other name) does not match host name ""wrong.example""",PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:04:33+01:00,M3,"Trusted certificate, incorrect hostname",MySQL Connector/Python 26.10.0,verified,5,NO,,,,InterfaceError,2026 (HY000): SSL connection error: error:0A000086:SSL routines::certificate verify failed,PostgreSQL: wrong.example routed to 127.0.0.1; MySQL: 127.0.0.2 differs from certificate SAN 127.0.0.1
+2026-11-15T10:12:33+01:00,M0,TLS unavailable,Psycopg 3.3.9,default,1,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:33+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,default,1,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,default,2,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,default,2,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,default,3,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,default,3,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,default,4,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,default,4,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,default,5,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,default,5,YES,NO,,,,,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,verified,1,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required",Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,verified,1,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,verified,2,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required",Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,verified,2,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,verified,3,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required",Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,verified,3,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,verified,4,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required",Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,verified,4,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,Psycopg 3.3.9,verified,5,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at ""::1"", port 5432 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 5432, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 5432 failed: server does not support SSL, but SSL was required",Correct hostname: localhost
+2026-11-15T10:12:34+01:00,M0,TLS unavailable,MySQL Connector/Python 26.10.0,verified,5,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,Correct hostname: localhost
+2026-11-21T15:56:24+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:25+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,default,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,default,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,1,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,1,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,2,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,2,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,3,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:26+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,3,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:27+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,4,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:27+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,4,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost
+2026-11-21T15:56:27+01:00,M2,"Trusted certificate, correct hostname",Psycopg 3.3.9,verified,5,YES,YES,TLSv1.3,TLS_AES_256_GCM_SHA384,,,Correct hostname: localhost
+2026-11-21T15:56:27+01:00,M2,"Trusted certificate, correct hostname",MySQL Connector/Python 26.10.0,verified,5,YES,YES,TLSv1.3,TLS_AES_128_GCM_SHA256,,,Correct hostname: localhost

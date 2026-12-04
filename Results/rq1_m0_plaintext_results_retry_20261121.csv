@@ -1,0 +1,5 @@
+driver,configuration,observations,successful_connections,tls_enabled_connections,plaintext_connections,failed_connections,source_file,methodology_note
+MySQL Connector/Python 26.10.0,default,5,5,0,5,0,m0_isolated_tls_matrix_retry_results_20261121.csv,MySQL used dedicated m0_tester account with mysql_native_password; PostgreSQL used tester account. Both isolated servers had TLS disabled.
+MySQL Connector/Python 26.10.0,verified,5,0,0,0,5,m0_isolated_tls_matrix_retry_results_20261121.csv,MySQL used dedicated m0_tester account with mysql_native_password; PostgreSQL used tester account. Both isolated servers had TLS disabled.
+Psycopg 3.3.9,default,5,5,0,5,0,m0_isolated_tls_matrix_retry_results_20261121.csv,MySQL used dedicated m0_tester account with mysql_native_password; PostgreSQL used tester account. Both isolated servers had TLS disabled.
+Psycopg 3.3.9,verified,5,0,0,0,5,m0_isolated_tls_matrix_retry_results_20261121.csv,MySQL used dedicated m0_tester account with mysql_native_password; PostgreSQL used tester account. Both isolated servers had TLS disabled.

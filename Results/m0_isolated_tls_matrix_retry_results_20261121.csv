@@ -1,0 +1,36 @@
+timestamp,mode,driver,configuration,trial,connection_success,tls_enabled,tls_version,cipher,error_type,error_message,hostname_test_method
+2026-11-21T23:01:11+01:00,M0,Psycopg 3.3.9,default,1,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:12+01:00,M0,MySQL Connector/Python 26.10.0,default,1,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,default,2,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,default,2,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,default,3,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,default,3,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,default,4,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,default,4,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,default,5,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,default,5,YES,NO,,,,,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,verified,1,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 55434, hostaddr: '::1': connection failed: connection to server at ""::1"", port 55434 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 55434, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required",localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,verified,1,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,verified,2,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 55434, hostaddr: '::1': connection failed: connection to server at ""::1"", port 55434 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 55434, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required",localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,verified,2,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,verified,3,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 55434, hostaddr: '::1': connection failed: connection to server at ""::1"", port 55434 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 55434, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required",localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,verified,3,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,verified,4,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 55434, hostaddr: '::1': connection failed: connection to server at ""::1"", port 55434 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 55434, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required",localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,verified,4,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,Psycopg 3.3.9,verified,5,NO,,,,OperationalError,"connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: 55434, hostaddr: '::1': connection failed: connection to server at ""::1"", port 55434 failed: server does not support SSL, but SSL was required
+- host: 'localhost', port: 55434, hostaddr: '127.0.0.1': connection failed: connection to server at ""127.0.0.1"", port 55434 failed: server does not support SSL, but SSL was required",localhost; isolated TLS-disabled server
+2026-11-21T23:01:13+01:00,M0,MySQL Connector/Python 26.10.0,verified,5,NO,,,,InterfaceError,2026 (HY000): SSL connection error: SSL is required but the server doesn't support it,localhost; isolated TLS-disabled server
