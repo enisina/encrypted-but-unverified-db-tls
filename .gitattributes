@@ -1,0 +1,14 @@
+
+# Include original Go source files
+Bonus_Driver_Matrix/Go/*.go -linguist-vendored -linguist-generated linguist-detectable
+
+# Include original Java source files
+Bonus_Driver_Matrix/Java/*.java -linguist-vendored -linguist-generated linguist-detectable
+Bonus_Driver_Matrix/Java/**/*.java -linguist-vendored -linguist-generated linguist-detectable
+
+# Include original JavaScript and TypeScript source files
+Bonus_Driver_Matrix/JavaScript/*.js -linguist-vendored -linguist-generated linguist-detectable
+Bonus_Driver_Matrix/JavaScript/*.ts -linguist-vendored -linguist-generated linguist-detectable
+
+# Include SQL database schemas in language statistics
+Database/*.sql linguist-detectable
