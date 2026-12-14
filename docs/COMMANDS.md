@@ -486,8 +486,8 @@ The history contains repeated project navigation and file inspection.
 Examples include:
 
 ``` powershell
-Set-Location "C:\Users\f-society\Desktop\T4B-Measurement"
-Set-Location "C:\Users\f-society\Desktop\T4B-GitHub-Compare"
+Set-Location "C:\Users\EniSina\Desktop\T4B-Measurement"
+Set-Location "C:\Users\EniSina\Desktop\T4B-GitHub-Compare"
 Get-Content .\docker-compose.yml
 Get-Content .gitattributes
 Get-ChildItem -Recurse -File
