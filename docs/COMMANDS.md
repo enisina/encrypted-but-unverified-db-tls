@@ -509,7 +509,7 @@ one historical run:
 
 ``` powershell
 # Start from the repository root
-Set-Location "C:\Users\f-society\Desktop\T4B-GitHub-Compare"
+Set-Location "C:\Users\EniSina\Desktop\T4B-GitHub-Compare"
 
 # Check tool availability
 python --version
